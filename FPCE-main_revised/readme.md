@@ -11,9 +11,9 @@ Rahman, A., Roy, K., Maliha, R., & Chowdhury, T. F. (2024, August). A fast exact
 ## 主要修改內容
 
 - data資料夾存放資料集
-- 新增C程式：`fpce_candidate.c`（依據原此程式碼`fpce.c`修改）
+- 新增C程式：`fpce_candidate.c`（依據原始程式碼`fpce.c`修改）
 - 新增Python程式：`export_fpce_excel_stdlib.py`
-- `results`資料夾存放我們自行實作原版與改良版FPCE已執行完成的實驗結果。
+- `results`資料夾存放使用原版與自行改良版FPCE執行所得的實驗結果。
 
 # 實驗環境
 
@@ -64,9 +64,10 @@ Rahman, A., Roy, K., Maliha, R., & Chowdhury, T. F. (2024, August). A fast exact
 ### 執行程式
 
 1. 用系統管理員身分開啟WSL
-2. 輸入：
+2. 進入專案資料夾並設定執行權限：
    ```bash
    cd ~/FPCE-main_revised
+   chmod +x code/FPCE/fpce code/FPCE/fpce_candidate
    ```
 3. 測試BioGRID資料集輸入：
    ```bash
